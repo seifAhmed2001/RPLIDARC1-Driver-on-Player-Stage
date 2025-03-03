@@ -5,8 +5,8 @@
 #include <stdio.h>
 #include <signal.h>
 #include <unistd.h>
-#include "sl_lidar.h"
-#include "sl_lidar_driver.h"
+#include <sl_lidar.h>
+#include <sl_lidar_driver.h>
 #include <playercore.h>
 #include <libplayerinterface/playerxdr.h>
 
@@ -19,7 +19,7 @@ extern "C" {
 // Forward declarations
 class RPLIDARC1;
 
-void lidar_Register(DriverTable* table);
+void lidar_register(DriverTable* table);
 Driver* rplidar_init(ConfigFile* cf, int section);
 
 class RPLIDARC1 : public ThreadedDriver {
@@ -32,11 +32,12 @@ public:
     void MainQuit();
     void Main();
 
-    int PublishLaserData(sl_lidar_response_measurement_node_hq_t* nodes, size_t count);
+    int publish_laser_data(sl_lidar_response_measurement_node_hq_t* nodes, size_t count);
 
 private:
     ILidarDriver* drv;
     player_devaddr_t laser_id;
+    // TODO: make the port number dynamic by checking init signals.
     const char* port = "/dev/ttyUSB0";
     const sl_u32 baudrate = 460800;
 };

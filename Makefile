@@ -1,4 +1,4 @@
-CXXFLAGS = $(shell pkg-config --cflags playerc++ opencv4) -g
+CXXFLAGS = $(shell pkg-config --cflags playerc++) -g
 LDLIBS = $(shell pkg-config --libs playerc++) -lplayercore -lplayerinterface -ltirpc
 CC = g++
 

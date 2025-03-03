@@ -1,7 +1,0 @@
-[
-{
-  "directory": "/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/build",
-  "command": "/usr/bin/g++ -Drplidar_EXPORTS -I/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/./robotics-deps/rplidar_sdk/sdk/include -I/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/./robotics-deps/player/include -I/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/./robotics-deps/player/include/player-3.1 -I/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/./robotics-deps/player/include/player-3.1/libplayercore -I/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/./robotics-deps/player/include/player-3.1/libplayerinterface -I/usr/include/tirpc  -fPIC -g -fPIC -std=gnu++17 -o CMakeFiles/rplidar.dir/rplidar.cpp.o -c /home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/rplidar.cpp",
-  "file": "/home/ahmad/robotics/drivers/RPLIDARC1-Driver-on-Player-Stage/rplidar.cpp"
-}
-]

@@ -7,7 +7,7 @@
 #include <unistd.h>
 #include <sl_lidar.h>
 #include <sl_lidar_driver.h>
-#include <playercore.h>
+#include <libplayercore/playercore.h>
 #include <libplayerinterface/playerxdr.h>
 
 using namespace sl;

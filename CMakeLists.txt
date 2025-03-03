@@ -25,10 +25,7 @@ set(RPLIDAR_SDK "./robotics-deps/rplidar_sdk")
 # Include directories
 include_directories(
     ${RPLIDAR_SDK}/sdk/include
-    ${PLAYER_INSTALL}/include
     ${PLAYER_INSTALL}/include/player-3.1
-    ${PLAYER_INSTALL}/include/player-3.1/libplayercore
-    ${PLAYER_INSTALL}/include/player-3.1/libplayerinterface
     /usr/include/tirpc
 )
 

@@ -2,8 +2,7 @@ cmake_minimum_required(VERSION 3.10)
 
 # Build deps first
 execute_process(
-    COMMAND bash -c "cd ./robotics-deps && ./install-player-stage.sh"
-    COMMAND bash -c "cd ./robotics-deps && ./install-rplidar-sdk.sh"
+    COMMAND bash -c "cd ./robotics-deps && ./install-player-stage.sh && ./install-rplidar-sdk.sh"
     WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
     RESULT_VARIABLE SCRIPT_RESULT
 )
